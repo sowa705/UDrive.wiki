@@ -18,9 +18,9 @@ When you start the play mode you should be able to drive the example car, you sh
 * `Rigidbody` - Required for physics calculations
 * `UWheelColliders` - Compute wheel friction forces and apply them to the vehicle's `Rigidbody`
 * Controllers
-    * TwoWheelSteeringController - Reads `VehicleInputParameter.Steer` value from the `UVehicle` and applies the correct steering angle to the `UWheelColliders`
-    * CarInputController - Reads player input with `InputManager` and writes the appropriate `VehicleInputParameters` to the `UVehicle`
-    * BrakingController - Reads input from `UVehicle` and applies brake torque to `UWheelColliders`
+    * `TwoWheelSteeringController` - Reads `VehicleInputParameter.Steer` value from the `UVehicle` and applies the correct steering angle to the `UWheelColliders`
+    * `CarInputController` - Reads player input with `InputManager` and writes the appropriate `VehicleInputParameters` to the `UVehicle`
+    * `BrakingController` - Reads input from `UVehicle` and applies brake torque to `UWheelColliders`
 * Assists
     * `TractionControl`
     * `AntiLockBrakingSystem`
